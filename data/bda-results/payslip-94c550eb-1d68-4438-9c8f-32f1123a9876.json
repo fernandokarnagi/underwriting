@@ -1,0 +1,48 @@
+{
+  "document_id": "payslip-94c550eb-1d68-4438-9c8f-32f1123a9876",
+  "processing_timestamp": "2025-01-20T10:30:00Z",
+  "matched_blueprint": "Payslip",
+  "document_class": "Payslip",
+  "confidence_score": 0.95,
+  "inference_result": {
+    "PayPeriodStartDate": "01-01-2025",
+    "PayPeriodEndDate": "31-01-2025",
+    "PayDate": "05-02-2025",
+    "EmployeeName": {
+      "FirstName": "John",
+      "LastName": "Citizen"
+    },
+    "EmployeeID": "EMP001234",
+    "EmployeePosition": "Manager",
+    "EmployerName": "Demo Company Pty Ltd",
+    "EmployerABN": "12 345 678 901",
+    "CurrentGrossPay": 10000.00,
+    "YTDGrossPay": 10000.00,
+    "CurrentNetPay": 7500.00,
+    "YTDNetPay": 7500.00,
+    "CurrentSuperannuationContribution": 1050.00,
+    "YTDSuperannuationContribution": 1050.00,
+    "CurrentIncomeTax": 1450.00,
+    "YTDIncomeTax": 1450.00,
+    "Deductions": [
+      {
+        "Description": "Health Insurance",
+        "Amount": 150.00
+      },
+      {
+        "Description": "Union Fees",
+        "Amount": 25.00
+      }
+    ],
+    "LeaveBalances": {
+      "AnnualLeave": 120.5,
+      "SickLeave": 76.0,
+      "LongServiceLeave": 0.0
+    }
+  },
+  "extraction_metadata": {
+    "pages_processed": 2,
+    "processing_time_ms": 1250,
+    "model_version": "bedrock-data-automation-v1.2"
+  }
+}

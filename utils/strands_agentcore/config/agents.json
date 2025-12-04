@@ -1,0 +1,36 @@
+{
+  "agents": [
+    {
+      "id": "SUPERVISOR", 
+      "name": "Supervisor",
+      "prompt_file": "supervisor-workflow.txt",
+      "tools": [
+        "get_application_details",
+        "get_document",
+        "get_bank_account_details",
+        "get_credit_report",
+        "generate_recommendation"
+      ]    },
+    {
+      "id": "INCOME_ASSESSMENT",
+      "name": "Income Assessment",
+      "prompt_file": "income-assessment-agent.txt",
+      "tools": [
+        "generate_income_assessment"
+      ]    },
+    {
+      "id": "EXPENSE_ASSESSMENT",
+      "name": "Expense Assessment",
+      "prompt_file": "expense-assessment-agent.txt",
+      "tools": [
+        "generate_expense_assessment"
+      ]    },
+    {
+      "id": "CREDIT_ASSESSMENT",
+      "name": "Credit Assessment",
+      "prompt_file": "credit-assessment-agent.txt",
+      "tools": [
+        "generate_credit_assessment"
+      ]    }    
+  ]
+}

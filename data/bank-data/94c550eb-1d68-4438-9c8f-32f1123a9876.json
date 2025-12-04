@@ -1,0 +1,147 @@
+{
+  "document_id": "bank-statement-94c550eb-1d68-4438-9c8f-32f1123a9876",
+  "processing_timestamp": "2025-01-20T10:35:00Z",
+  "matched_blueprint": "Bank-Statement",
+  "document_class": "Bank-Statement",
+  "confidence_score": 0.92,
+  "inference_result": {
+    "account_number": "111222333444",
+    "account_holder_name": "John Citizen",
+    "account_holder_address": "14 Darling Drive, Sydney NSW 2000",
+    "bank_name": "Demo Bank",
+    "bank_bsb": "123-456",
+    "account_type": "Checking",
+    "statement_start_date": "01/01/2025",
+    "statement_end_date": "31/01/2025",
+    "opening_balance": 5332.25,
+    "closing_balance": 7394.05,
+    "total_credits": 7500.00,
+    "total_debits": 5438.20,
+    "transaction_details": [
+      {
+        "date": "05/01/2025",
+        "description": "Salary - Demo Company Pty Ltd",
+        "debit": null,
+        "credit": 7500.00,
+        "balance": 12832.25
+      },
+      {
+        "date": "07/01/2025",
+        "description": "Rent Payment - Real Estate Agency",
+        "debit": 2800.00,
+        "credit": null,
+        "balance": 10032.25
+      },
+      {
+        "date": "08/01/2025",
+        "description": "Woolworths Supermarket",
+        "debit": 156.80,
+        "credit": null,
+        "balance": 9875.45
+      },
+      {
+        "date": "09/01/2025",
+        "description": "Shell Fuel",
+        "debit": 85.50,
+        "credit": null,
+        "balance": 9789.95
+      },
+      {
+        "date": "10/01/2025",
+        "description": "Netflix Subscription",
+        "debit": 16.99,
+        "credit": null,
+        "balance": 9772.96
+      },
+      {
+        "date": "12/01/2025",
+        "description": "Coles Supermarket",
+        "debit": 142.30,
+        "credit": null,
+        "balance": 9630.66
+      },
+      {
+        "date": "14/01/2025",
+        "description": "Electricity Bill - Energy Australia",
+        "debit": 180.45,
+        "credit": null,
+        "balance": 9450.21
+      },
+      {
+        "date": "15/01/2025",
+        "description": "Car Loan Payment - Bank",
+        "debit": 420.00,
+        "credit": null,
+        "balance": 9030.21
+      },
+      {
+        "date": "16/01/2025",
+        "description": "Pharmacy - Chemist Warehouse",
+        "debit": 45.60,
+        "credit": null,
+        "balance": 8984.61
+      },
+      {
+        "date": "18/01/2025",
+        "description": "Restaurant - Italian Bistro",
+        "debit": 89.50,
+        "credit": null,
+        "balance": 8895.11
+      },
+      {
+        "date": "20/01/2025",
+        "description": "Gym Membership - Fitness First",
+        "debit": 65.00,
+        "credit": null,
+        "balance": 8830.11
+      },
+      {
+        "date": "22/01/2025",
+        "description": "Credit Card Payment",
+        "debit": 500.00,
+        "credit": null,
+        "balance": 8330.11
+      },
+      {
+        "date": "24/01/2025",
+        "description": "Uber Ride",
+        "debit": 28.50,
+        "credit": null,
+        "balance": 8301.61
+      },
+      {
+        "date": "25/01/2025",
+        "description": "Woolworths Supermarket",
+        "debit": 178.90,
+        "credit": null,
+        "balance": 8122.71
+      },
+      {
+        "date": "27/01/2025",
+        "description": "Insurance Premium - NRMA",
+        "debit": 125.00,
+        "credit": null,
+        "balance": 7997.71
+      },
+      {
+        "date": "29/01/2025",
+        "description": "Coffee Shop",
+        "debit": 12.80,
+        "credit": null,
+        "balance": 7984.91
+      },
+      {
+        "date": "30/01/2025",
+        "description": "Petrol - BP",
+        "debit": 92.30,
+        "credit": null,
+        "balance": 7892.61
+      }
+    ]
+  },
+  "extraction_metadata": {
+    "pages_processed": 4,
+    "processing_time_ms": 1850,
+    "model_version": "bedrock-data-automation-v1.2"
+  }
+}

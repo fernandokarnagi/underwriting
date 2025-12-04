@@ -1,0 +1,64 @@
+{
+  "application_id": "94c550eb-1d68-4438-9c8f-32f1123a9876",
+  "application_date": "2025-01-15",
+  "applicant_name": {
+    "first_name": "John",
+    "last_name": "Citizen"
+  },
+  "date_of_birth": "1985-03-15",
+  "email": "john.citizen@email.com",
+  "phone": "+61412345678",
+  "address": {
+    "street": "14 Darling Drive",
+    "city": "Sydney",
+    "state": "NSW",
+    "postcode": "2000",
+    "country": "Australia"
+  },
+  "employment_status": "Full-time",
+  "employer": "Demo Company Pty Ltd",
+  "employment_duration": "3 years 2 months",
+  "position": "Manager",
+  "annual_income": 120000.00,
+  "loan_amount": 460000.00,
+  "loan_purpose": "Home Purchase",
+  "loan_term": 30,
+  "property_value": 575000.00,
+  "deposit_amount": 115000.00,
+  "housing_status": "Renting",
+  "dependents": 2,
+  "monthly_expenses": {
+    "rent": 2800.00,
+    "utilities": 300.00,
+    "groceries": 800.00,
+    "transport": 400.00,
+    "insurance": 250.00,
+    "other": 500.00
+  },
+  "existing_debts": [
+    {
+      "type": "Credit Card",
+      "balance": 5500.00,
+      "minimum_payment": 165.00
+    },
+    {
+      "type": "Car Loan",
+      "balance": 18000.00,
+      "minimum_payment": 420.00
+    }
+  ],
+  "assets": [
+    {
+      "type": "Savings Account",
+      "value": 125000.00
+    },
+    {
+      "type": "Superannuation",
+      "value": 85000.00
+    },
+    {
+      "type": "Vehicle",
+      "value": 25000.00
+    }
+  ]
+}

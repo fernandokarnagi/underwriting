@@ -1,0 +1,115 @@
+{
+  "report_id": "CR-94c550eb-1d68-4438-9c8f-32f1123a9876",
+  "report_date": "2025-01-20",
+  "bureau": "Demo Credit Bureau",
+  "personal_info": {
+    "name": {
+      "first_name": "John",
+      "last_name": "Citizen"
+    },
+    "date_of_birth": "1985-03-15",
+    "address": {
+      "street": "14 Darling Drive",
+      "city": "Sydney",
+      "state": "NSW",
+      "postcode": "2000"
+    },
+    "previous_addresses": [
+      {
+        "street": "25 George Street",
+        "city": "Sydney",
+        "state": "NSW",
+        "postcode": "2000",
+        "date_range": "2020-2023"
+      }
+    ]
+  },
+  "credit_score": 742,
+  "credit_score_range": "300-850",
+  "credit_rating": "Good",
+  "credit_accounts": [
+    {
+      "account_type": "Credit Card",
+      "creditor": "Demo Bank Visa",
+      "account_number": "****1234",
+      "date_opened": "2020-05-15",
+      "credit_limit": 8000.00,
+      "current_balance": 5500.00,
+      "payment_status": "Current",
+      "payment_history": "Excellent",
+      "utilization_rate": 0.69
+    },
+    {
+      "account_type": "Auto Loan",
+      "creditor": "Demo Finance Co",
+      "account_number": "****5678",
+      "date_opened": "2022-08-10",
+      "original_amount": 35000.00,
+      "current_balance": 18000.00,
+      "payment_status": "Current",
+      "payment_history": "Good",
+      "monthly_payment": 420.00
+    },
+    {
+      "account_type": "Personal Loan",
+      "creditor": "Demo Credit Union",
+      "account_number": "****9012",
+      "date_opened": "2019-03-20",
+      "original_amount": 15000.00,
+      "current_balance": 0.00,
+      "payment_status": "Closed - Paid",
+      "payment_history": "Excellent",
+      "date_closed": "2023-11-15"
+    }
+  ],
+  "payment_history": [
+    {
+      "account": "Demo Bank Visa",
+      "last_12_months": "000000000000",
+      "late_payments_24_months": 0,
+      "missed_payments_24_months": 0
+    },
+    {
+      "account": "Demo Finance Co",
+      "last_12_months": "000000000000",
+      "late_payments_24_months": 1,
+      "missed_payments_24_months": 0
+    }
+  ],
+  "credit_inquiries": [
+    {
+      "date": "2024-11-15",
+      "creditor": "Demo Mortgage Lender",
+      "inquiry_type": "Hard",
+      "purpose": "Mortgage Application"
+    },
+    {
+      "date": "2024-08-22",
+      "creditor": "Demo Bank",
+      "inquiry_type": "Soft",
+      "purpose": "Account Review"
+    }
+  ],
+  "public_records": [],
+  "credit_utilization": 0.34,
+  "length_of_credit_history": {
+    "oldest_account": "2019-03-20",
+    "newest_account": "2022-08-10",
+    "average_age_months": 42
+  },
+  "credit_mix": [
+    "Credit Cards",
+    "Auto Loans",
+    "Personal Loans"
+  ],
+  "risk_factors": [
+    "High credit card utilization (69% on primary card)",
+    "Recent mortgage inquiry may indicate additional debt"
+  ],
+  "positive_factors": [
+    "No missed payments in 24 months",
+    "Good payment history overall",
+    "Successfully paid off personal loan",
+    "Diverse credit mix"
+  ]
+}

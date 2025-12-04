@@ -1,0 +1,39 @@
+{
+    "name": "generate_recommendation",
+    "description": "Generate final loan recommendation based on all assessment results",
+    "inputSchema": {
+        "json": {
+            "type": "object",
+            "required": [
+                "application_id",
+                "overall_recommendation",
+                "recommendation_rationale",
+                "key_findings_summary"
+            ],
+            "properties": {
+                "application_id": {
+                    "type": "string",
+                    "description": "Unique identifier for the loan application"
+                },
+                "overall_recommendation": {
+                    "type": "string",
+                    "enum": ["APPROVE", "MORE_INFORMATION_REQUIRED"],
+                    "description": "Your overall recommendation for this application"
+                },
+                "recommendation_rationale": {
+                    "type": "string",
+                    "description": "An explanation of the reasoning behind your recommendation (max 50 words)"
+                },
+                "key_findings_summary": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Array of key findings, with each element as a separate paragraph highlighting critical findings from the assessments (max 5 paragraphs, max 20 words each)",
+                    "maxItems": 5,
+                    "minItems": 0
+                }
+            }
+        }
+    }
+}

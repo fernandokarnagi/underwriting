@@ -1,0 +1,181 @@
+{
+    "name": "generate_income_assessment",
+    "description": "Generate an income assessment report",
+    "inputSchema": {
+        "json": {
+            "type": "object",
+            "required": [
+                "application_id",
+                "assessment_type",
+                "assessment_criteria"
+            ],
+            "properties": {
+                "application_id": {
+                    "type": "string",
+                    "description": "The ID of the application being assessed"
+                },
+                "assessment_type": {
+                    "type": "string",
+                    "description": "Type of assessment being performed",
+                    "const": "INCOME"
+                },
+                "assessment_criteria": {
+                    "type": "object",
+                    "description": "Container for income assessment checks",
+                    "required": [
+                        "verify_name_matches",
+                        "verify_job_title_matches",
+                        "verify_employer_matches",
+                        "verify_salary_within_range",
+                        "verify_address",
+                        "verify_bank_deposits_match",
+                        "verify_employment_history"
+                    ],
+                    "properties": {
+                        "verify_name_matches": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Does the applicant name in the application match the employee name shown in the payslip?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_job_title_matches": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Does the job title in the payslip match the position stated in the application?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_employer_matches": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Does the employer name in the payslip match the employer stated in the application?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_salary_within_range": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Calculate: Is declared_salary - annualized_payslip_salary <= $10,000?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_address": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Is the residential address provided in the application consistent with the address shown in bank records?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_bank_deposits_match": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Are recurring salary deposits found in the bank transactions equal to the net pay amount shown in the payslip?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_employment_history": {
+                            "type": "object",
+                            "properties": {
+                                "question": { 
+                                    "type": "string",
+                                    "const": "Based on the reported year to date gross pay, does the payslip indicate more than 6 months of employment history?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the income assessment process"
+                                },
+                                "explanation": { 
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                },
+                                "result": { 
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            }
+        }
+    }
+}

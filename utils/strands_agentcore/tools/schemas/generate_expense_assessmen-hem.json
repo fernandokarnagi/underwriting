@@ -1,0 +1,206 @@
+{
+    "name": "generate_expense_assessment",
+    "description": "Schema for evaluating top-level Household Expenditure Measure (HEM) categories against bank statement data",
+    "inputSchema": {
+        "type": "object",
+        "required": [
+            "application_id",
+            "assessment_type",
+            "assessment_criteria"
+        ],
+        "properties": {
+            "application_id": {
+                "type": "string",
+                "description": "Unique identifier for the loan application being assessed"
+            },
+            "assessment_type": {
+                "type": "string",
+                "description": "Specifies this is a HEM expense assessment",
+                "const": "HEM_EXPENSE"
+            },
+            "assessment_criteria": {
+                "type": "object",
+                "description": "Container for the six main HEM expense categories assessment",
+                "required": [
+                    "verify_food_groceries",
+                    "verify_housing_property",
+                    "verify_transport",
+                    "verify_communications",
+                    "verify_healthcare",
+                    "verify_discretionary"
+                ],
+                "properties": {
+                    "verify_food_groceries": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's food and grocery expenses align with HEM benchmarks?",
+                                "description": "Assessment question for food and grocery category including supermarket and food delivery expenses"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for food and grocery category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    },
+                    "verify_housing_property": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's housing and property expenses align with HEM benchmarks?",
+                                "description": "Assessment question for housing category including rent/mortgage, utilities, and maintenance"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for housing and property category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    },
+                    "verify_transport": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's transport expenses align with HEM benchmarks?",
+                                "description": "Assessment question for transport category including fuel, public transport, and vehicle costs"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for transport category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    },
+                    "verify_communications": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's communications expenses align with HEM benchmarks?",
+                                "description": "Assessment question for communications category including phone, internet, and streaming services"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for communications category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    },
+                    "verify_healthcare": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's healthcare expenses align with HEM benchmarks?",
+                                "description": "Assessment question for healthcare category including medical expenses and medications"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for healthcare category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    },
+                    "verify_discretionary": {
+                        "type": "object",
+                        "properties": {
+                            "question": {
+                                "type": "string",
+                                "const": "Do the applicant's discretionary expenses align with HEM benchmarks?",
+                                "description": "Assessment question for discretionary spending including entertainment, shopping, and recreation"
+                            },
+                            "monthly_amount": {
+                                "type": "number",
+                                "description": "Total monthly spend identified for discretionary category"
+                            },
+                            "hem_benchmark": {
+                                "type": "number",
+                                "description": "HEM benchmark amount for this category based on household composition"
+                            },
+                            "result": {
+                                "type": "string",
+                                "enum": ["BELOW_HEM", "AT_HEM", "ABOVE_HEM"],
+                                "description": "Comparison result of actual spending against HEM benchmark"
+                            },
+                            "explanation": {
+                                "type": "string",
+                                "description": "Brief justification (max 20 words) with key values supporting the result."
+                            }
+                        },
+                        "required": ["question", "monthly_amount", "hem_benchmark", "result", "explanation"]
+                    }
+                },
+                "additionalProperties": false
+            }
+        }
+    }
+}

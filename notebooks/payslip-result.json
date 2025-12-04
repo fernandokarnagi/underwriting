@@ -1,0 +1,20 @@
+{
+  "matched_blueprint": "Payslip",
+  "document_class": "Payslip",
+  "inference_result": {
+    "PayPeriodStartDate": "01/03/2025",
+    "PayPeriodEndDate": "31/03/2025",
+    "PayDate": "10/03/2025",
+    "EmployeeName": "{'FirstName': 'John', 'MiddleName': None, 'LastName': 'Citizen'}",
+    "EmployeePosition": "Manager",
+    "EmployerName": "Demo Company Pty Ltd",
+    "CurrentGrossPay": 8457,
+    "YTDGrossPay": 76113,
+    "CurrentNetPay": 6500,
+    "YTDNetPay": 58500,
+    "CurrentSuperannuationContribution": 1014.84,
+    "YTDSuperannuationContribution": 9133.56,
+    "CurrentIncomeTax": 1957,
+    "YTDIncomeTax": 17613
+  }
+}

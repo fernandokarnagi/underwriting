@@ -1,0 +1,288 @@
+{
+  "matched_blueprint": "Bank-Statement",
+  "document_class": "Bank-Statement",
+  "inference_result": {
+    "account_number": "111 222 333 444",
+    "account_holder_name": "MR JOHN CITIZEN",
+    "account_holder_address": "14 DARLING DR SYDNEY NSW 2000",
+    "bank_name": "demo co",
+    "account_type": "Everyday Savings Account",
+    "transaction_details": [
+      {
+        "date": "04-01-25",
+        "description": "Opening balance",
+        "debit": 0,
+        "credit": 0,
+        "balance": 1000
+      },
+      {
+        "date": "05-01-25",
+        "description": "Woolworths Melbourne Central",
+        "debit": 282.45,
+        "credit": 0,
+        "balance": 717.55
+      },
+      {
+        "date": "07-01-25",
+        "description": "7-Eleven South Melbourne",
+        "debit": 85.3,
+        "credit": 0,
+        "balance": 632.25
+      },
+      {
+        "date": "10-01-25",
+        "description": "Salary",
+        "debit": 0,
+        "credit": 4200,
+        "balance": 4832.25
+      },
+      {
+        "date": "12-01-25",
+        "description": "Telstra Bill",
+        "debit": 189,
+        "credit": 0,
+        "balance": 4643.25
+      },
+      {
+        "date": "15-01-25",
+        "description": "Bunnings Warehouse Northland",
+        "debit": 445.3,
+        "credit": 0,
+        "balance": 4197.95
+      },
+      {
+        "date": "16-01-25",
+        "description": "Coles Express Brunswick",
+        "debit": 175.4,
+        "credit": 0,
+        "balance": 4022.55
+      },
+      {
+        "date": "18-01-25",
+        "description": "Event Cinemas Crown",
+        "debit": 148.5,
+        "credit": 0,
+        "balance": 3874.05
+      },
+      {
+        "date": "20-01-25",
+        "description": "Uber Eats Payment",
+        "debit": 92.95,
+        "credit": 0,
+        "balance": 3781.1
+      },
+      {
+        "date": "22-01-25",
+        "description": "Boost Juice Melbourne Central",
+        "debit": 28.95,
+        "credit": 0,
+        "balance": 3752.15
+      },
+      {
+        "date": "25-01-25",
+        "description": "Rebel Sport Highpoint",
+        "debit": 329.99,
+        "credit": 0,
+        "balance": 3422.16
+      },
+      {
+        "date": "28-01-25",
+        "description": "Medicare Rebate",
+        "debit": 0,
+        "credit": 775.5,
+        "balance": 4197.66
+      },
+      {
+        "date": "31-01-25",
+        "description": "Origin Energy",
+        "debit": 365.3,
+        "credit": 0,
+        "balance": 3132.36
+      },
+      {
+        "date": "01-02-25",
+        "description": "Rent Payment",
+        "debit": 650,
+        "credit": 0,
+        "balance": 4282.36
+      },
+      {
+        "date": "03-02-25",
+        "description": "JB Hi-Fi South Yarra",
+        "debit": 399,
+        "credit": 0,
+        "balance": 2083.36
+      },
+      {
+        "date": "10-02-25",
+        "description": "Salary",
+        "debit": 0,
+        "credit": 4200,
+        "balance": 6283.36
+      },
+      {
+        "date": "12-02-25",
+        "description": "Menulog Payment",
+        "debit": 135.8,
+        "credit": 0,
+        "balance": 6147.56
+      },
+      {
+        "date": "14-02-25",
+        "description": "Dan Murphy's Richmond",
+        "debit": 258.75,
+        "credit": 0,
+        "balance": 5888.81
+      },
+      {
+        "date": "16-02-25",
+        "description": "Officeworks Carlton",
+        "debit": 189.95,
+        "credit": 0,
+        "balance": 5698.86
+      },
+      {
+        "date": "18-02-25",
+        "description": "Myer Melbourne",
+        "debit": 425,
+        "credit": 0,
+        "balance": 5273.86
+      },
+      {
+        "date": "20-02-25",
+        "description": "BP Service Station",
+        "debit": 182.5,
+        "credit": 0,
+        "balance": 5091.36
+      },
+      {
+        "date": "22-02-25",
+        "description": "Grill'd Brunswick",
+        "debit": 82.9,
+        "credit": 0,
+        "balance": 5008.46
+      },
+      {
+        "date": "25-02-25",
+        "description": "Chemist Warehouse Fitzroy",
+        "debit": 165.2,
+        "credit": 0,
+        "balance": 4843.26
+      },
+      {
+        "date": "28-02-25",
+        "description": "Netflix Subscription",
+        "debit": 15.99,
+        "credit": 0,
+        "balance": 4827.27
+      },
+      {
+        "date": "01-03-25",
+        "description": "Rent Payment",
+        "debit": 650,
+        "credit": 0,
+        "balance": 4177.27
+      },
+      {
+        "date": "03-03-25",
+        "description": "Optus Bill",
+        "debit": 175,
+        "credit": 0,
+        "balance": 4002.27
+      },
+      {
+        "date": "05-03-25",
+        "description": "Kmart Brunswick",
+        "debit": 334.5,
+        "credit": 0,
+        "balance": 3667.77
+      },
+      {
+        "date": "10-03-25",
+        "description": "Salary",
+        "debit": 0,
+        "credit": 4200,
+        "balance": 7867.77
+      },
+      {
+        "date": "12-03-25",
+        "description": "Apple Store Online",
+        "debit": 529,
+        "credit": 0,
+        "balance": 7338.77
+      },
+      {
+        "date": "15-03-25",
+        "description": "Fitness First Payment",
+        "debit": 164.95,
+        "credit": 0,
+        "balance": 7173.82
+      },
+      {
+        "date": "18-03-25",
+        "description": "Spotlight Preston",
+        "debit": 295,
+        "credit": 0,
+        "balance": 6878.82
+      },
+      {
+        "date": "20-03-25",
+        "description": "Uber Trip",
+        "debit": 88.45,
+        "credit": 0,
+        "balance": 6790.37
+      },
+      {
+        "date": "22-03-25",
+        "description": "David Jones Melbourne CBD",
+        "debit": 425,
+        "credit": 0,
+        "balance": 6365.37
+      },
+      {
+        "date": "25-03-25",
+        "description": "Target Northland",
+        "debit": 245.6,
+        "credit": 0,
+        "balance": 6119.77
+      },
+      {
+        "date": "28-03-25",
+        "description": "Pizza Hut Delivery",
+        "debit": 92.9,
+        "credit": 0,
+        "balance": 6026.87
+      },
+      {
+        "date": "30-03-25",
+        "description": "BWS Brunswick",
+        "debit": 165,
+        "credit": 0,
+        "balance": 5861.87
+      },
+      {
+        "date": "01-04-25",
+        "description": "AGL Energy",
+        "debit": 195.3,
+        "credit": 0,
+        "balance": 5666.57
+      },
+      {
+        "date": "03-04-25",
+        "description": "Priceline Pharmacy",
+        "debit": 148.95,
+        "credit": 0,
+        "balance": 5517.62
+      },
+      {
+        "date": "04-04-25",
+        "description": "Closing balance",
+        "debit": 0,
+        "credit": 0,
+        "balance": 5517.62
+      }
+    ],
+    "statement_start_date": "04-01-25",
+    "statement_end_date": "04-04-25"
+  }
+}

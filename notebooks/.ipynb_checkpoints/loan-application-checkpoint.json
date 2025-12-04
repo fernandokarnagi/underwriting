@@ -1,0 +1,13 @@
+{
+  "application_id": "94c550eb-1d68-4438-9c8f-32f1123a9876",
+  "applicant_name": {
+    "first_name": "John",
+    "last_name": "Citizen"
+  },
+  "loan_amount": 460000,
+  "annual_income": 120000,
+  "employment_status": "Full-time",
+  "employer": "Demo Company Pty Ltd",
+  "application_date": "2025-01-15",
+  "loan_purpose": "Home Purchase"
+}

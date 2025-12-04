@@ -1,0 +1,97 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"description": "Payslip for an employee of Demo Company Pty Ltd",
+	"class": "Payslip",
+	"type": "object",
+	"definitions": {
+		"Name": {
+			"type": "object",
+			"properties": {
+				"FirstName": {
+					"type": "string",
+					"inferenceType": "explicit"
+				},
+				"MiddleName": {
+					"type": "string",
+					"inferenceType": "explicit",
+					"instruction": "if available"
+				},
+				"LastName": {
+					"type": "string",
+					"inferenceType": "explicit"
+				}
+			}
+		}
+	},
+	"properties": {
+		"PayPeriodStartDate": {
+			"type": "string",
+			"inferenceType": "inferred",
+			"instruction": "What is the Pay Period Start Date? DD-MM-YYYY Format"
+		},
+		"PayPeriodEndDate": {
+			"type": "string",
+			"inferenceType": "inferred",
+			"instruction": "What is the Pay Period End Date? DD-MM-YYYY Format"
+		},
+		"PayDate": {
+			"type": "string",
+			"inferenceType": "inferred",
+			"instruction": "What is the Pay Date? DD-MM-YYYY Format"
+		},
+		"EmployeeName": {
+			"$ref": "#/definitions/Name",
+			"instruction": "-"
+		},
+		"EmployeePosition": {
+			"type": "string",
+			"inferenceType": "explicit",
+			"instruction": "What is the Employee's position or role?"
+		},
+		"EmployerName": {
+			"type": "string",
+			"inferenceType": "explicit",
+			"instruction": "What is the name of the Employer?"
+		},			
+		"CurrentGrossPay": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Current Gross Pay?"
+		},
+		"YTDGrossPay": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Year to date (YTD) Gross Pay?"
+		},
+		"CurrentNetPay": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Current Net Pay?"
+		},
+		"YTDNetPay": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Year to date (YTD) Net Pay?"
+		},
+		"CurrentSuperannuationContribution": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Current Superannuation Contribution?"
+		},
+		"YTDSuperannuationContribution": {
+			"type": "number",
+			"inferenceType": "explicit",
+			"instruction": "What is the Year to date (YTD) Superannuation Contribution?"
+		},
+		"CurrentIncomeTax": {
+			"type": "number",
+			"inferenceType": "inferred",
+			"instruction": "What is the Year to date (YTD) Income Tax amount? In absolute value format (no arithmetic signs)"
+		},
+		"YTDIncomeTax": {
+			"type": "number",
+			"inferenceType": "inferred",
+			"instruction": "What is the Year to date (YTD) Income Tax amount? In absolute value format (no arithmetic signs)"
+		}   
+	}
+}

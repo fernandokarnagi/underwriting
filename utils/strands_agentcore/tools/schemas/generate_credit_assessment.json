@@ -1,0 +1,139 @@
+{
+    "name": "generate_credit_assessment",
+    "description": "Schema for performing basic validation checks on credit report data",
+    "inputSchema": {
+        "json": {
+            "type": "object",
+            "required": [
+                "application_id",
+                "assessment_type",
+                "assessment_criteria"
+            ],
+            "properties": {
+                "application_id": {
+                    "type": "string",
+                    "description": "Unique identifier for the loan application being assessed"
+                },
+                "assessment_type": {
+                    "type": "string",
+                    "description": "Specifies this is a credit assessment",
+                    "const": "CREDIT"
+                },
+                "assessment_criteria": {
+                    "type": "object",
+                    "description": "Container for credit assessment checks",
+                    "required": [
+                        "verify_credit_score",
+                        "verify_payment_history",
+                        "verify_recent_inquiries",
+                        "verify_account_defaults",
+                        "verify_existing_home_loan"
+                    ],
+                    "properties": {
+                        "verify_credit_score": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Is the credit score above the minimum threshold for refinancing (<600)?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the credit assessment process"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_payment_history": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Has the applicant maintained consistent payment history over the last 12 months?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the credit assessment process"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_recent_inquiries": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Are recent credit inquiries within acceptable frequency (<3 in last 6 months)?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the credit assessment process"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_account_defaults": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Are there any defaults, bankruptcies, or serious credit infringements?",
+                                    "description": "Assessment of serious credit issues"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "A specific evaluation criteria that must be assessed as part of the credit assessment process"
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_existing_home_loan": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Does the report show an existing, current home loan that has been opened for >12 months?",
+                                    "description": "A specific evaluation criteria that must be assessed as part of the credit assessment process"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            }
+        }
+    }
+}

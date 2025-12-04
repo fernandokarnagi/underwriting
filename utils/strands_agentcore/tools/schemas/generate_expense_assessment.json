@@ -1,0 +1,139 @@
+{
+    "name": "generate_expense_assessment",
+    "description": "Schema for performing basic validation checks on expense patterns from bank statement data",
+    "inputSchema": {
+        "json": {
+            "type": "object",
+            "required": [
+                "application_id",
+                "assessment_type",
+                "assessment_criteria"
+            ],
+            "properties": {
+                "application_id": {
+                    "type": "string",
+                    "description": "Unique identifier for the loan application being assessed"
+                },
+                "assessment_type": {
+                    "type": "string",
+                    "description": "Specifies this is an expense assessment",
+                    "const": "EXPENSE"
+                },
+                "assessment_criteria": {
+                    "type": "object",
+                    "description": "Container for expense assessment checks",
+                    "required": [
+                        "verify_recurring_expenses",
+                        "verify_expense_stability",
+                        "verify_large_transactions",
+                        "verify_expense_patterns",
+                        "verify_end_of_month_balance"
+                    ],
+                    "properties": {
+                        "verify_recurring_expenses": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Are recurring expenses (rent, utilities, subscriptions) consistent across the statement period?",
+                                    "description": "Assessment of consistency in regular payment amounts and timing"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_expense_stability": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Is monthly total spending stable across the statement period?",
+                                    "description": "Assessment of consistency in overall monthly spending patterns"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_large_transactions": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Are there any unusual large transactions that require explanation?",
+                                    "description": "Assessment of significant or unusual transactions"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_expense_patterns": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Are expense patterns consistent with declared living expenses?",
+                                    "description": "Assessment of alignment between actual spending and declared expenses"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        },
+                        "verify_end_of_month_balance": {
+                            "type": "object",
+                            "properties": {
+                                "question": {
+                                    "type": "string",
+                                    "const": "Does the account maintain positive end-of-month balances?",
+                                    "description": "Assessment of account balance management"
+                                },
+                                "result": {
+                                    "type": "string",
+                                    "enum": ["PASS", "FAIL", "UNKNOWN"],
+                                    "description": "The result of your evaluation of the question."
+                                },
+                                "explanation": {
+                                    "type": "string",
+                                    "description": "Brief justification (max 20 words) with key values supporting the result."
+                                }
+                            },
+                            "required": ["question", "result", "explanation"]
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            }
+        }
+    }
+}

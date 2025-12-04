@@ -1,0 +1,5 @@
+boto3
+jsonschema
+strands-agents
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit
